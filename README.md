@@ -1,39 +1,58 @@
 # Image3DJs
+&emsp;&emsp;最近自如团队实现了一个裸眼3D效果，有点小火，各平台的版本都随之产生了，这怎么少得了鸿蒙的，此组件便是该效果在鸿蒙Js上的实现，感谢自如团队的创意！
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+## 效果图
+<img src="screen/Image3DJs.gif"/>
 
-#### 软件架构
-软件架构说明
+## 如何使用
+1.在你的css中定义你的组件宽高（也可以在hml中通过style来定义）
+```css
+.image_3d {
+    width: 100%;
+    height: 460px;
+}
+```
+2.在你的hml中写页面
+```hml
+<element name="image_3d" src="../../common/commonent/Image3D/Image3D.hml"></element>
+<div class="container">
+    <image_3d class="image_3d"
+              img-background="/common/images/background.png"
+              img-mid="/common/images/mid.png"
+              img-foreground="/common/images/foreground.png">
+    </image_3d>
+    <!--下面须有你自己的布局，否则image3D组件会超过组件边界-->
+    <div style="width: 100%; height: 200px; background-color: white;"></div> 
+</div>
+```
+
+hml中可以使用的自定义属性
+
+| name           | format | description        | default_value  |
+| :-------------:| :----: | :----------------: | :------------: |
+| scale          | float  | 底图和上层图的放大比例 | 1.2            |
+| sensitivity    | float  | 灵敏度              | 1              |
+| img-background | string | 底层图片路径         | “ ”            |
+| img-mid        | string | 中层图片路径         | “ ”            |
+| img-foreground | string | 上层图片路径         | “ ”            |
+
+## 实现原理
+&emsp;&emsp;裸眼3D效果，其实就是将图片分为三层（底层、中层、上层），然后将底层与上层进行放大，使其尺寸大于控件尺寸，再监听手机方向传感器，根据手机方向变化来对底层和上层图片进行位移（底层图片的位移方向要与上层图片的位移方向相反哦），中层则不动，以此在视觉上给人一种3D的效果。
+
+## 运行要求
+SDK 6+
+
+## LICENSE
+```
+Copyright (c) 2021 ZhangXiaoqiu
+Image3DJs is licensed under Mulan PSL v2.
+You can use this software according to the terms and conditions of the Mulan PSL v2.
+You may obtain a copy of Mulan PSL v2 at:
+         http://license.coscl.org.cn/MulanPSL2
+THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND,
+EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT,
+MERCHANTABILITY OR FIT FOR A PARTICULAR PURPOSE.
+See the Mulan PSL v2 for more details.
+```
 
 
-#### 安装教程
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)

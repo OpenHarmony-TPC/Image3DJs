@@ -1,0 +1,12 @@
+<element name="image_3d" src="../../common/commonent/Image3D/Image3D.hml"></element>
+<div class="container">
+    <image_3d class="image_3d"
+              img-background="/common/images/background.png"
+              img-mid="/common/images/mid.png"
+              img-foreground="/common/images/foreground.png">
+    </image_3d>
+    <!--下面须有你自己的布局，否则image3D组件会超过组件边界-->
+    <text class="text_description">
+        请通过前后左右翻转手机，来控制上方Image3D组件的裸眼3D效果
+    </text>
+</div>
