@@ -1,0 +1,17 @@
+<stack ref="stack_image_3d">
+    <!--将三个动画属性分三层执行，同一层无法同时使用可变参数-->
+    <div style="width : 100%; height : 100%; transform : scale({{ scale }});">
+        <div style="width : 100%; height : 100%; transform : translateY({{ translateYBackground }});">
+            <image style="width : 100%; height : 100%; transform : translateX({{ translateXBackground }});
+                    object-fit : fill;" src="{{ imgBackground }}}"></image>
+        </div>
+    </div>
+    <image style="width : 100%; height : 100%; object-fit : fill;" src="{{ imgMid }}}"></image>
+    <!--将三个动画属性分三层执行，同一层无法同时使用可变参数-->
+    <div style="width : 100%; height : 100%; transform : scale({{ scale }});">
+        <div style="width : 100%; height : 100%; transform : translateY({{ translateYForeground }});">
+            <image style="width : 100%; height : 100%; transform : translateX({{ translateXForeground }});
+                    object-fit : fill;" src="{{ imgForeground }}}"></image>
+        </div>
+    </div>
+</stack>
