@@ -77,7 +77,7 @@ export default {
         this.comHeight = parseInt(this.$refs.stack_image_3d.getBoundingClientRect().height * this.scale)
         // 计算最大可位移距离
         this.maxTranslateX = this.comWidth * (this.scale - 1) / 2 / 2
-        this.maxTranslateX = this.comWidth * (this.scale - 1) / 2 / 2
+        this.maxTranslateY = this.comHeight * (this.scale - 1) / 2 / 2
     },
     onDetached() {
         // 取消订阅设备方向传感器数据
