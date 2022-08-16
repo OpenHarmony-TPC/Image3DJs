@@ -1,4 +1,4 @@
-<element name="image_3d" src="../../common/commonent/Image3D/Image3D.hml"></element>
+<element name="image_3d" src="@ohos/image3djs/src/main/js/components/Image3D/Image3D.hml"></element>
 <div class="container">
     <image_3d class="image_3d"
               img-background="/common/images/background.png"
