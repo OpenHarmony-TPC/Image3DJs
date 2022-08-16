@@ -1,0 +1,13 @@
+{
+  "name": "@ohos/image3djs",
+  "description": "a npm package which contains arkUI2.0 page",
+  "ohos": {
+    "org": ""
+  },
+  "version": "1.0.0",
+  "main": "src/main/js/components/index/index.js",
+  "types": "",
+  "repository": {},
+  "license": "ISC",
+  "dependencies": {}
+}

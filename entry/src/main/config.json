@@ -10,10 +10,11 @@
   "deviceConfig": {},
   "module": {
     "package": "com.zxq.image3d",
-    "name": ".MyApplication",
-    "mainAbility": "com.zxq.image3d.MainAbility",
+    "name": ".entry",
+    "mainAbility": ".MainAbility",
     "deviceType": [
-      "phone"
+      "default",
+      "tablet"
     ],
     "distro": {
       "deliveryWithInstall": true,
@@ -34,14 +35,15 @@
           }
         ],
         "orientation": "unspecified",
-        "name": "com.zxq.image3d.MainAbility",
-        "icon": "$media:icon",
-        "srcPath": "default",
-        "srcLanguage": "js",
-        "description": "$string:mainability_description",
         "formsEnabled": false,
-        "label": "$string:entry_MainAbility",
+        "name": ".MainAbility",
+        "srcLanguage": "js",
+        "srcPath": "MainAbility",
+        "icon": "$media:icon",
+        "description": "$string:MainAbility_desc",
+        "label": "$string:MainAbility_label",
         "type": "page",
+        "visible": true,
         "launchType": "standard"
       }
     ],
@@ -50,7 +52,7 @@
         "pages": [
           "pages/index/index"
         ],
-        "name": "default",
+        "name": ".MainAbility",
         "window": {
           "designWidth": 1080,
           "autoDesignWidth": false

@@ -14,7 +14,7 @@
 ```
 2.在你的hml中写页面
 ```hml
-<element name="image_3d" src="../../common/commonent/Image3D/Image3D.hml"></element>
+<element name="image_3d" src="@ohos/image3djs/src/main/js/components/Image3D/Image3D.hml"></element>
 <div class="container">
     <image_3d class="image_3d"
               img-background="/common/images/background.png"
@@ -40,7 +40,7 @@ hml中可以使用的自定义属性
 &emsp;&emsp;裸眼3D效果，其实就是将图片分为三层（底层、中层、上层），然后将底层与上层进行放大，使其尺寸大于控件尺寸，再监听手机方向传感器，根据手机方向变化来对底层和上层图片进行位移（底层图片的位移方向要与上层图片的位移方向相反哦），中层则不动，以此在视觉上给人一种3D的效果。
 
 ## 运行要求
-SDK 6+
+SDK 9+
 
 ## LICENSE
 ```

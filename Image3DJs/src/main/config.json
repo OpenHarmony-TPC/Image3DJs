@@ -1,0 +1,24 @@
+{
+  "app": {
+    "bundleName": "com.zxq.image3d",
+    "vendor": "zxq",
+    "version": {
+      "code": 1000000,
+      "name": "1.0.0"
+    }
+  },
+  "deviceConfig": {},
+  "module": {
+    "package": "com.zxq.image3d",
+    "deviceType": [
+      "default",
+      "tablet"
+    ],
+    "distro": {
+      "deliveryWithInstall": true,
+      "moduleName": "Image3DJs",
+      "moduleType": "har"
+    },
+    "uiSyntax": "js"
+  }
+}
