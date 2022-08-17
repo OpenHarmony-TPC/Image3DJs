@@ -10,6 +10,6 @@
   "repository": {},
   "license": "ISC",
   "dependencies": {
-    "@ohos/Image3DJs": "file:../Image3DJs"
+    "@ohos/image3djs": "file:../Image3DJs"
   }
 }

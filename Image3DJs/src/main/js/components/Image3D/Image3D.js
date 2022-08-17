@@ -48,8 +48,8 @@ export default {
     },
     onInit() {
         // 设置默认值
-        this.scale = this.scale == undefined ? 1.2 : this.scale;
-        this.sensitivity = this.sensitivity == undefined ? 1 : this.sensitivity;
+        this.scale = this.scale === undefined ? 1.2 : this.scale;
+        this.sensitivity = this.sensitivity === undefined ? 1 : this.sensitivity;
     },
     onReady() {
         var that = this;
@@ -98,7 +98,7 @@ export default {
         } else {
             this.translateY = translateY;
         }
-    }
+    },
 }
 
 

@@ -1,10 +1,12 @@
 {
-  "name": "@ohos/Image3DJs",
+  "name": "@ohos/image3djs",
   "description": "一个具有裸眼3D效果的image组件",
   "types": "",
   "keywords": [
-    "Image3DJs",
     "image",
+    "image3d",
+    "image3djs",
+    "Image3DJs",
     "OpenHarmony"
   ],
   "author": "ohos_tpc",
