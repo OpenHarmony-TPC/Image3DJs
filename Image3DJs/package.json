@@ -1,13 +1,20 @@
 {
-  "name": "@ohos/image3djs",
-  "description": "a npm package which contains arkUI2.0 page",
-  "ohos": {
-    "org": ""
-  },
-  "version": "1.0.0",
-  "main": "src/main/js/components/index/index.js",
+  "name": "@ohos/Image3DJs",
+  "description": "一个具有裸眼3D效果的image组件",
   "types": "",
-  "repository": {},
-  "license": "ISC",
-  "dependencies": {}
+  "keywords": [
+    "Image3DJs",
+    "image",
+    "OpenHarmony"
+  ],
+  "author": "ohos_tpc",
+  "ohos": {
+    "org": "opensource"
+  },
+  "main": "",
+  "repository": "https://gitee.com/openharmony-tpc/Image3DJs",
+  "version": "1.0.0",
+  "dependencies": {},
+  "license": "Apache License 2.0",
+  "devDependencies": {}
 }
