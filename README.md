@@ -4,6 +4,12 @@
 ## 效果图
 <img src="screen/Image3DJs.gif"/>
 
+## 下载安装
+```
+npm install @ohos/image3djs --save
+```
+OpenHarmony npm 环境配置等更多内容，请参考参考安装教程 [如何安装 OpenHarmony npm 包](https://gitee.com/openharmony-tpc/docs/blob/master/OpenHarmony_npm_usage.md)
+
 ## 如何使用
 1.在你的css中定义你的组件宽高（也可以在hml中通过style来定义）
 ```css
