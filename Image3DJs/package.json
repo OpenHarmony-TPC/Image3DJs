@@ -6,7 +6,6 @@
     "image",
     "image3d",
     "image3djs",
-    "Image3DJs",
     "OpenHarmony"
   ],
   "author": "ohos_tpc",
@@ -15,7 +14,7 @@
   },
   "main": "",
   "repository": "https://gitee.com/openharmony-tpc/Image3DJs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": {},
   "license": "Apache License 2.0",
   "devDependencies": {}
